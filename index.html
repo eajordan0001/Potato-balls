@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>可以可以地瓜球 - 團訂助手</title>
+    <title>地瓜球 - 團訂助手</title>
     <style>
         :root { --main: #FFD700; --dark: #1a1a1a; --line: #00B900; --red: #ff4d4d; }
         * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; font-family: -apple-system, "Noto Sans TC", sans-serif; }
@@ -53,7 +53,7 @@
 </head>
 <body>
 
-<div class="header">可以可以地瓜球 - 團訂助手</div>
+<div class="header">地瓜球 - 團訂助手</div>
 
 <div class="user-nav" id="tabs">
     <button class="btn-add" onclick="showModal(true)">+ 新增人員</button>
@@ -216,7 +216,7 @@
 
     function sendLine() {
         if(!users.length) return alert("還沒有點餐資料喔！");
-        let msg = "【可以可以地瓜球 - 團訂清單】\n";
+        let msg = "【地瓜球 - 團訂清單】\n";
         let sum = 0;
         users.forEach(u => {
             if(u.orders.length) {
